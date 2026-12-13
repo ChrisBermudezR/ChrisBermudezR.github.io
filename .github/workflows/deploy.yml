@@ -1,0 +1,60 @@
+# Publica el sitio en GitHub Pages cada vez que subes cambios a la rama "main".
+# No necesitas modificar este archivo.
+name: Publicar en GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # permite ejecutarlo a mano desde la pestaña "Actions"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      # Calcula la ruta base: '/' si el repositorio es <usuario>.github.io,
+      # o '/<nombre-del-repo>/' para cualquier otro repositorio.
+      - name: Calcular ruta base
+        run: |
+          REPO="${GITHUB_REPOSITORY#*/}"
+          if [[ "${REPO,,}" == *.github.io ]]; then
+            echo "BASE_PATH=/" >> "$GITHUB_ENV"
+          else
+            echo "BASE_PATH=/${REPO}/" >> "$GITHUB_ENV"
+          fi
+
+      - name: Instalar dependencias
+        run: npm install
+
+      - name: Construir el sitio
+        run: npm run build
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
