@@ -71,6 +71,27 @@ npm run dev           # inicia el sitio de prueba
 Abre en el navegador de Windows la dirección que aparece (normalmente **http://localhost:5173**).
 Cada vez que guardes un archivo, la página se actualiza sola. Para detenerlo: `Ctrl + C`.
 
+### Si el navegador dice que no encuentra localhost (WSL)
+
+1. Revisa que `npm run dev` siga corriendo en la terminal y que muestre algo como:
+
+   ```
+   VITE v8.x  ready
+   ➜  Local:   http://localhost:5173/
+   ➜  Network: http://172.xx.xx.xx:5173/
+   ```
+
+   Si en vez de eso aparece un error, casi siempre es porque Node es viejo: `node -v` debe decir v20.19 o más (ver sección 2).
+2. Prueba en el navegador de Windows la dirección de la línea **Network** (`http://172.xx.xx.xx:5173/`). Esa siempre funciona desde WSL.
+3. Si quieres que `localhost` funcione siempre, crea en Windows el archivo `C:\Users\<tu-usuario>\.wslconfig` con:
+
+   ```
+   [wsl2]
+   networkingMode=mirrored
+   ```
+
+   y en PowerShell ejecuta `wsl --shutdown`; luego abre Ubuntu de nuevo.
+
 ---
 
 ## 4. Publicar en GitHub Pages
