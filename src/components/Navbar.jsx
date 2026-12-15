@@ -8,6 +8,7 @@ const secciones = [
   { s: 'sobre-mi', label: 'Sobre mí' },
   { s: 'experiencia', label: 'Experiencia' },
   { s: 'publicaciones', label: 'Publicaciones' },
+  { s: 'docencia', label: 'Docencia' },
   { s: 'contacto', label: 'Contacto' },
 ]
 

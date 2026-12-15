@@ -157,6 +157,7 @@ function Experiencia() {
   )
 }
 
+
 function Publicaciones() {
   const [tipo, setTipo] = useState('articulo')
   const lista = publicaciones.filter((p) => p.tipo === tipo).sort((a, b) => b.anio - a.anio)
@@ -196,9 +197,37 @@ function Publicaciones() {
   )
 }
 
-function ConferenciasDocencia() {
+function Docencia() {
   return (
-    <Section id="conferencias" eyebrow="Divulgación" title="Conferencias, docencia y reconocimientos">
+    <Section id="docencia" eyebrow="Enseñanza" title="Docencia">
+      <ol className="timeline">
+        {docencia.map((d) => (
+          <li key={d.curso + d.periodo} className="timeline-item">
+            <span className="timeline-dot" />
+            <div className="card">
+              <div className="timeline-head">
+                <h3>{d.curso}</h3>
+                <span className="badge">{d.periodo}</span>
+              </div>
+              <p className="muted">
+                {d.cargo} · {d.entidad} · {d.lugar}
+              </p>
+              <ul className="bullets">
+                {d.detalles.map((l) => (
+                  <li key={l}>{l}</li>
+                ))}
+              </ul>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </Section>
+  )
+}
+
+function ConferenciasReconocimientos() {
+  return (
+    <Section id="conferencias" eyebrow="Divulgación" title="Conferencias y reconocimientos" alt>
       <div className="two-col">
         <div>
           <h3 className="sub-title">Conferencias recientes</h3>
@@ -222,18 +251,6 @@ function ConferenciasDocencia() {
           </ul>
         </div>
         <div>
-          <h3 className="sub-title">Docencia</h3>
-          <ul className="simple-list">
-            {docencia.map((d) => (
-              <li key={d.periodo + d.curso}>
-                <span className="badge">{d.periodo}</span>
-                <div>
-                  <strong>{d.curso}</strong>
-                  <p className="muted">{d.entidad}</p>
-                </div>
-              </li>
-            ))}
-          </ul>
           <h3 className="sub-title">Reconocimientos</h3>
           <ul className="simple-list">
             {reconocimientos.map((r) => (
@@ -254,7 +271,7 @@ function ConferenciasDocencia() {
 
 function UltimosPosts() {
   return (
-    <Section id="blog" eyebrow="Blog" title="Últimas entradas" alt>
+    <Section id="blog" eyebrow="Blog" title="Últimas entradas">
       <div className="post-grid">
         {posts.slice(0, 3).map((p) => (
           <Link key={p.slug} to={`/blog/${p.slug}`} className="card post-card">
@@ -304,7 +321,8 @@ export default function Home() {
       <Competencias />
       <Experiencia />
       <Publicaciones />
-      <ConferenciasDocencia />
+      <Docencia />
+      <ConferenciasReconocimientos />
       <UltimosPosts />
       <Contacto />
     </>

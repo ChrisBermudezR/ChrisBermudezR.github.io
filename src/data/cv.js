@@ -14,7 +14,7 @@ export const perfil = {
   ubicacion: 'Cali, Colombia',
   foto: 'images/Perfil_Github.jpg',
   resumen:
-    'Transformo e interpreto datos biológicos, ambientales y geoespaciales en información para la conservación de la biodiversidad. Más de 12 años de experiencia en planificación espacial marina, monitoreo de la variabilidad climática y datos abiertos de biodiversidad en el Pacífico colombiano.',
+    'Transformo e interpreto datos biológicos, ambientales y geoespaciales en información para la conservación de la biodiversidad. 21 años de experiencia en planificación espacial marina, monitoreo de la variabilidad climática y datos abiertos de biodiversidad en el Pacífico colombiano.',
   // Texto largo de la sección "Sobre mí". Cada elemento es un párrafo.
   sobreMi: [
     'Soy biólogo con Maestría en Ciencias – Biología (Universidad del Valle), Maestría en Ingeniería – Ciencia de Datos (Pontificia Universidad Javeriana) y especialización en Sistemas de Información Geográfica (SENA).',
@@ -23,7 +23,7 @@ export const perfil = {
   ],
   // Cifras destacadas que aparecen debajo de la presentación.
   cifras: [
-    { valor: '12+', etiqueta: 'años de experiencia' },
+    { valor: '21', etiqueta: 'años de experiencia' },
     { valor: '16', etiqueta: 'artículos científicos' },
     { valor: '6', etiqueta: 'conjuntos de datos en GBIF' },
     { valor: '9', etiqueta: 'expediciones oceanográficas' },
@@ -87,20 +87,7 @@ export const experiencia = [
       'Expedición Antártica ICEMAN (2018–2019) y 8 expediciones oceanográficas en el Pacífico colombiano.',
     ],
   },
-  {
-    cargo: 'Docente de posgrado (hora cátedra)',
-    entidad: 'Universidad del Valle · Diplomado en SIG y aplicaciones en conservación',
-    lugar: 'Virtual',
-    periodo: 'feb – ago 2026',
-    logros: ['Diseñé y dicté talleres de introducción a los SIG aplicados a la conservación para 20 estudiantes.'],
-  },
-  {
-    cargo: 'Docente de posgrado (hora cátedra)',
-    entidad: 'Universidad del Valle · Diplomado en SIG y aplicaciones en conservación',
-    lugar: 'Virtual',
-    periodo: 'ago – dic 2025',
-    logros: ['Diseñé y dicté talleres de introducción a los SIG aplicados a la conservación para 20 estudiantes.'],
-  },
+  
   {
     cargo: 'Biólogo – Consultor SIG',
     entidad: 'CCCP – DIMAR',
@@ -179,13 +166,70 @@ export const conferencias = [
 ]
 
 export const docencia = [
-  { periodo: '2026', curso: 'Diplomado en SIG y aplicaciones en conservación (posgrado, virtual)', entidad: 'Universidad del Valle' },
-  { periodo: '2025', curso: 'Diplomado en SIG y aplicaciones en conservación (posgrado, virtual)', entidad: 'Universidad del Valle' },
-  { periodo: '2012', curso: 'Biología de la Conservación', entidad: 'Universidad del Valle' },
-  { periodo: '2010 – 2012', curso: 'Biología General, programa preuniversitario "Plan Talentos"', entidad: 'Universidad del Valle' },
-  { periodo: '2010', curso: 'Biología de la Conservación', entidad: 'Universidad del Valle, Sede Pacífico' },
-  { periodo: '2006', curso: 'Taller de control biológico de Aedes aegypti', entidad: 'Universidad del Valle – Instituto Nacional de Salud' },
-  { periodo: '2005', curso: 'Zoología de Artrópodos y laboratorio', entidad: 'Universidad del Valle, Sede Pacífico' },
+  {
+    cargo: 'Docente de posgrado (hora cátedra)',
+    curso: 'Diplomado en SIG y aplicaciones en conservación (virtual)',
+    entidad: 'Universidad del Valle',
+    lugar: 'Cali, Colombia',
+    periodo: '2026',
+    detalles: ['Clases de sistemas de información geográfica aplicados a la conservación.'],
+  },
+  {
+    cargo: 'Docente de posgrado (hora cátedra)',
+    curso: 'Diplomado en SIG y aplicaciones en conservación (virtual)',
+    entidad: 'Universidad del Valle',
+    lugar: 'Cali, Colombia',
+    periodo: 'ago – dic 2025',
+    detalles: ['10 horas de clase para 20 estudiantes.'],
+  },
+  {
+    cargo: 'Docente universitario (hora cátedra)',
+    curso: 'Biología de la Conservación',
+    entidad: 'Universidad del Valle',
+    lugar: 'Cali, Colombia',
+    periodo: 'feb – jun 2012',
+    detalles: ['Tecnología en Ecología y Manejo Ambiental: 7 h/semana, 15 estudiantes.'],
+  },
+  {
+    cargo: 'Docente preuniversitario',
+    curso: 'Biología General, programa "Plan Talentos" de la Alcaldía de Cali',
+    entidad: 'Universidad del Valle',
+    lugar: 'Cali, Colombia',
+    periodo: 'ago 2010 – jun 2012',
+    detalles: ['40 h/semana, cerca de 80 estudiantes por año.'],
+  },
+  {
+    cargo: 'Docente universitario (hora cátedra)',
+    curso: 'Biología de la Conservación',
+    entidad: 'Universidad del Valle, Sede Pacífico',
+    lugar: 'Buenaventura, Colombia',
+    periodo: 'feb – jun 2010',
+    detalles: ['7 h/semana, 40 estudiantes.'],
+  },
+  {
+    cargo: 'Instructor',
+    curso: 'Curso de taxonomía de libélulas (Odonata)',
+    entidad: 'Programa Ondas – Colciencias',
+    lugar: 'Mitú, Vaupés, Colombia',
+    periodo: '2008',
+    detalles: ['Curso para niños indígenas de la comunidad Tucano.'],
+  },
+  {
+    cargo: 'Docente de capacitación',
+    curso: 'Taller de control biológico de Aedes aegypti',
+    entidad: 'Universidad del Valle',
+    lugar: 'Cali, Colombia',
+    periodo: 'ene 2006',
+    detalles: ['Dirigido a funcionarios del Instituto Nacional de Salud y la Secretaría de Salud de Santander.'],
+  },
+  {
+    cargo: 'Docente universitario (hora cátedra)',
+    curso: 'Zoología de Artrópodos y su laboratorio',
+    entidad: 'Universidad del Valle, Sede Pacífico',
+    lugar: 'Buenaventura, Colombia',
+    periodo: 'feb – jun 2005',
+    detalles: ['7 h/semana, 20 estudiantes.'],
+  },
 ]
 
 export const reconocimientos = [
