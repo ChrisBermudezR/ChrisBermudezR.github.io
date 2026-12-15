@@ -12,9 +12,9 @@ export const perfil = {
   nombre: 'Christian Bermúdez-Rivas',
   titulo: 'Biólogo · Científico de datos · Especialista en SIG',
   ubicacion: 'Cali, Colombia',
-  foto: 'images/Perfil_Github.png',
+  foto: 'images/Perfil_Github.jpg',
   resumen:
-    'Convierto datos biológicos, oceanográficos y geoespaciales en información para la conservación de la biodiversidad. Más de 12 años de experiencia en planificación espacial marina, monitoreo de la variabilidad climática y datos abiertos de biodiversidad en el Pacífico colombiano.',
+    'Transformo e interpreto datos biológicos, ambientales y geoespaciales en información para la conservación de la biodiversidad. Más de 12 años de experiencia en planificación espacial marina, monitoreo de la variabilidad climática y datos abiertos de biodiversidad en el Pacífico colombiano.',
   // Texto largo de la sección "Sobre mí". Cada elemento es un párrafo.
   sobreMi: [
     'Soy biólogo con Maestría en Ciencias – Biología (Universidad del Valle), Maestría en Ingeniería – Ciencia de Datos (Pontificia Universidad Javeriana) y especialización en Sistemas de Información Geográfica (SENA).',
@@ -86,6 +86,13 @@ export const experiencia = [
       'Contacto técnico de DIMAR ante el SiB Colombia y administrador de la Colección Biológica CB-CCCP; publiqué 6 conjuntos de datos en GBIF.',
       'Expedición Antártica ICEMAN (2018–2019) y 8 expediciones oceanográficas en el Pacífico colombiano.',
     ],
+  },
+  {
+    cargo: 'Docente de posgrado (hora cátedra)',
+    entidad: 'Universidad del Valle · Diplomado en SIG y aplicaciones en conservación',
+    lugar: 'Virtual',
+    periodo: 'feb – ago 2026',
+    logros: ['Diseñé y dicté talleres de introducción a los SIG aplicados a la conservación para 20 estudiantes.'],
   },
   {
     cargo: 'Docente de posgrado (hora cátedra)',
@@ -172,6 +179,7 @@ export const conferencias = [
 ]
 
 export const docencia = [
+  { periodo: '2026', curso: 'Diplomado en SIG y aplicaciones en conservación (posgrado, virtual)', entidad: 'Universidad del Valle' },
   { periodo: '2025', curso: 'Diplomado en SIG y aplicaciones en conservación (posgrado, virtual)', entidad: 'Universidad del Valle' },
   { periodo: '2012', curso: 'Biología de la Conservación', entidad: 'Universidad del Valle' },
   { periodo: '2010 – 2012', curso: 'Biología General, programa preuniversitario "Plan Talentos"', entidad: 'Universidad del Valle' },
@@ -181,12 +189,14 @@ export const docencia = [
 ]
 
 export const reconocimientos = [
+  { anio: '2026', titulo: 'Medalla a la excelencia', entidad: 'Dirección General Marítima, por el desempeño científico' },
   { anio: '2023', titulo: 'Medalla a la excelencia', entidad: 'Dirección General Marítima, por el desempeño científico' },
-  { anio: '2016', titulo: 'Mejor conferencia del sector Defensa', entidad: 'Conferencia Colombiana de Usuarios Esri (coautor)' },
+  { anio: '2016', titulo: 'Mejor conferencia del sector Defensa', entidad: 'Conferencia Colombiana de Usuarios Esri' },
 ]
 
 export const idiomas = [
   { idioma: 'Español', nivel: 'Nativo' },
   { idioma: 'Inglés', nivel: 'C1' },
   { idioma: 'Francés', nivel: 'A1' },
+  { idioma: 'Portugués', nivel: 'A1' },
 ]

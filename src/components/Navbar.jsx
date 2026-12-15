@@ -38,6 +38,12 @@ export default function Navbar() {
               {label}
             </Link>
           ))}
+          <NavLink to="/cursos" onClick={cerrar}>
+            Cursos
+          </NavLink>
+          <NavLink to="/mapa" onClick={cerrar}>
+            Mapa
+          </NavLink>
           <NavLink to="/blog" onClick={cerrar}>
             Blog
           </NavLink>

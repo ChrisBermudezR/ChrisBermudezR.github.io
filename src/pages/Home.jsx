@@ -37,10 +37,10 @@ function Hero() {
           <p className="lead">{perfil.resumen}</p>
           <div className="hero-actions">
             <a className="btn btn-white" href={perfil.cv} target="_blank" rel="noreferrer">
-              <Icon name="download" size={18} /> CV completo
+              <Icon name="download" size={18} /> CV 
             </a>
             <a className="btn btn-outline" href={perfil.resume} target="_blank" rel="noreferrer">
-              <Icon name="download" size={18} /> Resume (2 págs.)
+              <Icon name="download" size={18} /> Resumé
             </a>
           </div>
           <div className="hero-social">
